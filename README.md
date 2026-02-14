@@ -6,5 +6,5 @@
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/project-name.git
-cd project-name
+git clone https://github.com/AniketKumar64/make-it.git
+cd make it
